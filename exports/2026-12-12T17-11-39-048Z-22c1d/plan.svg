@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="plan-svg" id="cad1" data-plan="editor"
+    viewBox="-163.27 -163.27 1826.55 1276.55" width="100%" height="100%" preserveAspectRatio="xMidYMid meet"
+    style="display:block;user-select:none;touch-action:none;background:#181b1e;font-family:inherit;font-variant-numeric:tabular-nums"
+    stroke-linejoin="round" stroke-linecap="round"
+    role="group" aria-label="평면도 · 치수 단위 mm">
+    <defs>
+    <pattern id="cad1-grid" width="100" height="100" patternUnits="userSpaceOnUse" viewBox="0 0 50 50">
+      <path d="M50 0H0V50" stroke="#839299" opacity=".23" stroke-width="1.45" fill="none"/>
+      <path d="M10 0V50M20 0V50M30 0V50M40 0V50M0 10H50M0 20H50M0 30H50M0 40H50"
+        stroke="#839299" opacity=".065" stroke-width=".62"/>
+    </pattern>
+  </defs>
+  <style>
+    #cad1 [data-id] { cursor:grab }
+    #cad1 [data-id]:is(:hover,:focus-visible) {color:#9df1ca; outline:none}
+    #cad1 [data-id]:active {cursor:grabbing}
+  </style>
+  <rect x="0" y="0" width="1500" height="900" rx="0" fill="#1c2023" />
+  <rect x="-163.27" y="-163.27" width="1826.55" height="1276.55" rx="0" fill="url(#cad1-grid)" /><path fill="#abb5b8" fill-rule="evenodd"
+    d="M-11 -11H1511V911H-11Z M0 0H1500V900H0Z"/>
+    <g data-id="door1" tabindex="0" role="button" aria-label="문" aria-pressed="false" transform="translate(1400 900) rotate(180)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.29">
+      <g transform="translate(-50 -7)">
+        <rect x="-1" y="-1" width="102" height="16" rx="0" fill="transparent" stroke="none"/><rect x="0" y="-5" width="100" height="13" rx="0" fill="#1c2023" stroke="none"/><path d="M0 -4L0 7" /><path d="M100 -4L100 7" /><rect x="0" y="7" width="4" height="100" rx="0" fill="#343c41" /><path d="M100 7 A100 100 0 0 1 0 107" stroke-opacity=".72"/>
+      </g>
+    </g><g data-id="assembly1" tabindex="0" role="button" aria-label="추상화 1" aria-pressed="false" transform="translate(125 4) rotate(0)" color="#c3aff5"
+    fill="none" stroke="currentColor" stroke-width="0.55">
+      <g transform="translate(-84 -3)">
+        <rect x="-1" y="-1" width="170" height="8" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="168" height="6" rx="0.18" fill="#343c41" stroke-dasharray="0.72 0.30000000000000004"/><rect x="0" y="0" width="168" height="3.84" rx="0" fill="#343136" transform="rotate(0 84 1.92)" fill-opacity=".78"/><rect x="5.04" y="3.54" width="157.92" height="0.72" rx="0" fill="#f2ecde" transform="rotate(0 84 3.9000000000000004)" fill-opacity=".78"/><rect x="16.8" y="4.08" width="70.56" height="0.48" rx="0" fill="#cf573d" transform="rotate(0 52.08 4.32)" fill-opacity=".78"/><rect x="128.1" y="5.22" width="5.88" height="0.48" rx="0" fill="#24252b" transform="rotate(0 131.04 5.459999999999999)" fill-opacity=".78"/><ellipse cx="104.16" cy="5.1" rx="35.28" ry="0.36" fill="#87a7b6" transform="rotate(0 104.16 5.1)" fill-opacity=".78"/><rect x="15.96" y="5.58" width="136.08" height="0.36" rx="0" fill="#f2ecde" transform="rotate(0 84 5.76)" fill-opacity=".78"/><rect x="84.84" y="4.38" width="65.52" height="0.48" rx="0" fill="#326464" transform="rotate(0 117.6 4.62)" fill-opacity=".78"/>
+      </g>
+    </g><g data-id="assembly2" tabindex="0" role="button" aria-label="추상화 2" aria-pressed="false" transform="translate(375 4) rotate(0)" color="#c3aff5"
+    fill="none" stroke="currentColor" stroke-width="0.55">
+      <g transform="translate(-84 -3)">
+        <rect x="-1" y="-1" width="170" height="8" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="168" height="6" rx="0.18" fill="#343c41" stroke-dasharray="0.72 0.30000000000000004"/><rect x="0" y="0" width="168" height="3.84" rx="0" fill="#343136" transform="rotate(0 84 1.92)" fill-opacity=".78"/><rect x="5.04" y="3.54" width="157.92" height="0.72" rx="0" fill="#f2ecde" transform="rotate(0 84 3.9000000000000004)" fill-opacity=".78"/><rect x="80.64" y="4.08" width="70.56" height="0.48" rx="0" fill="#e5b557" transform="rotate(0 115.91999999999999 4.32)" fill-opacity=".78"/><rect x="129.78" y="5.22" width="5.88" height="0.48" rx="0" fill="#24252b" transform="rotate(0 132.72 5.459999999999999)" fill-opacity=".78"/><ellipse cx="63.84" cy="5.1" rx="35.28" ry="0.36" fill="#643d3f" transform="rotate(0 63.84 5.1)" fill-opacity=".78"/><rect x="15.96" y="5.58" width="136.08" height="0.36" rx="0" fill="#f2ecde" transform="rotate(0 84 5.76)" fill-opacity=".78"/><rect x="17.64" y="4.38" width="65.52" height="0.48" rx="0" fill="#313f64" transform="rotate(0 50.4 4.62)" fill-opacity=".78"/>
+      </g>
+    </g><g data-id="assembly3" tabindex="0" role="button" aria-label="추상화 3" aria-pressed="false" transform="translate(625 4) rotate(0)" color="#c3aff5"
+    fill="none" stroke="currentColor" stroke-width="0.55">
+      <g transform="translate(-84 -3)">
+        <rect x="-1" y="-1" width="170" height="8" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="168" height="6" rx="0.18" fill="#343c41" stroke-dasharray="0.72 0.30000000000000004"/><rect x="0" y="0" width="168" height="3.84" rx="0" fill="#343136" transform="rotate(0 84 1.92)" fill-opacity=".78"/><rect x="5.04" y="3.54" width="157.92" height="0.72" rx="0" fill="#f2ecde" transform="rotate(0 84 3.9000000000000004)" fill-opacity=".78"/><rect x="16.8" y="4.08" width="70.56" height="0.48" rx="0" fill="#326464" transform="rotate(0 52.08 4.32)" fill-opacity=".78"/><rect x="128.1" y="5.22" width="5.88" height="0.48" rx="0" fill="#24252b" transform="rotate(0 131.04 5.459999999999999)" fill-opacity=".78"/><ellipse cx="104.16" cy="5.1" rx="35.28" ry="0.36" fill="#cf573d" transform="rotate(0 104.16 5.1)" fill-opacity=".78"/><rect x="15.96" y="5.58" width="136.08" height="0.36" rx="0" fill="#f2ecde" transform="rotate(0 84 5.76)" fill-opacity=".78"/><rect x="84.84" y="4.38" width="65.52" height="0.48" rx="0" fill="#87a7b6" transform="rotate(0 117.6 4.62)" fill-opacity=".78"/>
+      </g>
+    </g><g data-id="assembly4" tabindex="0" role="button" aria-label="추상화 4" aria-pressed="false" transform="translate(875 4) rotate(0)" color="#c3aff5"
+    fill="none" stroke="currentColor" stroke-width="0.55">
+      <g transform="translate(-84 -3)">
+        <rect x="-1" y="-1" width="170" height="8" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="168" height="6" rx="0.18" fill="#343c41" stroke-dasharray="0.72 0.30000000000000004"/><rect x="0" y="0" width="168" height="3.84" rx="0" fill="#343136" transform="rotate(0 84 1.92)" fill-opacity=".78"/><rect x="5.04" y="3.54" width="157.92" height="0.72" rx="0" fill="#f2ecde" transform="rotate(0 84 3.9000000000000004)" fill-opacity=".78"/><rect x="80.64" y="4.08" width="70.56" height="0.48" rx="0" fill="#313f64" transform="rotate(0 115.91999999999999 4.32)" fill-opacity=".78"/><rect x="129.78" y="5.22" width="5.88" height="0.48" rx="0" fill="#24252b" transform="rotate(0 132.72 5.459999999999999)" fill-opacity=".78"/><ellipse cx="63.84" cy="5.1" rx="35.28" ry="0.36" fill="#e5b557" transform="rotate(0 63.84 5.1)" fill-opacity=".78"/><rect x="15.96" y="5.58" width="136.08" height="0.36" rx="0" fill="#f2ecde" transform="rotate(0 84 5.76)" fill-opacity=".78"/><rect x="17.64" y="4.38" width="65.52" height="0.48" rx="0" fill="#643d3f" transform="rotate(0 50.4 4.62)" fill-opacity=".78"/>
+      </g>
+    </g><g data-id="assembly5" tabindex="0" role="button" aria-label="추상화 5" aria-pressed="false" transform="translate(1125 4) rotate(0)" color="#c3aff5"
+    fill="none" stroke="currentColor" stroke-width="0.55">
+      <g transform="translate(-84 -3)">
+        <rect x="-1" y="-1" width="170" height="8" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="168" height="6" rx="0.18" fill="#343c41" stroke-dasharray="0.72 0.30000000000000004"/><rect x="0" y="0" width="168" height="3.84" rx="0" fill="#343136" transform="rotate(0 84 1.92)" fill-opacity=".78"/><rect x="5.04" y="3.54" width="157.92" height="0.72" rx="0" fill="#f2ecde" transform="rotate(0 84 3.9000000000000004)" fill-opacity=".78"/><rect x="16.8" y="4.08" width="70.56" height="0.48" rx="0" fill="#87a7b6" transform="rotate(0 52.08 4.32)" fill-opacity=".78"/><rect x="128.1" y="5.22" width="5.88" height="0.48" rx="0" fill="#24252b" transform="rotate(0 131.04 5.459999999999999)" fill-opacity=".78"/><ellipse cx="104.16" cy="5.1" rx="35.28" ry="0.36" fill="#326464" transform="rotate(0 104.16 5.1)" fill-opacity=".78"/><rect x="15.96" y="5.58" width="136.08" height="0.36" rx="0" fill="#f2ecde" transform="rotate(0 84 5.76)" fill-opacity=".78"/><rect x="84.84" y="4.38" width="65.52" height="0.48" rx="0" fill="#cf573d" transform="rotate(0 117.6 4.62)" fill-opacity=".78"/>
+      </g>
+    </g><g data-id="assembly6" tabindex="0" role="button" aria-label="추상화 6" aria-pressed="false" transform="translate(1375 4) rotate(0)" color="#c3aff5"
+    fill="none" stroke="currentColor" stroke-width="0.55">
+      <g transform="translate(-84 -3)">
+        <rect x="-1" y="-1" width="170" height="8" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="168" height="6" rx="0.18" fill="#343c41" stroke-dasharray="0.72 0.30000000000000004"/><rect x="0" y="0" width="168" height="3.84" rx="0" fill="#343136" transform="rotate(0 84 1.92)" fill-opacity=".78"/><rect x="5.04" y="3.54" width="157.92" height="0.72" rx="0" fill="#f2ecde" transform="rotate(0 84 3.9000000000000004)" fill-opacity=".78"/><rect x="80.64" y="4.08" width="70.56" height="0.48" rx="0" fill="#643d3f" transform="rotate(0 115.91999999999999 4.32)" fill-opacity=".78"/><rect x="129.78" y="5.22" width="5.88" height="0.48" rx="0" fill="#24252b" transform="rotate(0 132.72 5.459999999999999)" fill-opacity=".78"/><ellipse cx="63.84" cy="5.1" rx="35.28" ry="0.36" fill="#313f64" transform="rotate(0 63.84 5.1)" fill-opacity=".78"/><rect x="15.96" y="5.58" width="136.08" height="0.36" rx="0" fill="#f2ecde" transform="rotate(0 84 5.76)" fill-opacity=".78"/><rect x="17.64" y="4.38" width="65.52" height="0.48" rx="0" fill="#e5b557" transform="rotate(0 50.4 4.62)" fill-opacity=".78"/>
+      </g>
+    </g><g data-id="assembly7" tabindex="0" role="button" aria-label="조각 1" aria-pressed="false" transform="translate(500 396) rotate(0)" color="#c3aff5"
+    fill="none" stroke="currentColor" stroke-width="2.84">
+      <g transform="translate(-45 -45)">
+        <rect x="-1" y="-1" width="92" height="92" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="90" height="90" rx="2.6999999999999997" fill="#343c41" stroke-dasharray="10.799999999999999 4.5"/><rect x="0" y="0" width="90" height="90" rx="0" fill="#d8d6cd" transform="rotate(0 45 45)" fill-opacity=".78"/><rect x="2.7" y="2.7" width="84.6" height="84.6" rx="0" fill="#f4f2e9" transform="rotate(0 45 45)" fill-opacity=".78"/><rect x="27.9" y="87.3" width="34.2" height="1.8" rx="0" fill="#a39164" transform="rotate(0 45 88.2)" fill-opacity=".78"/><rect x="14.4" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(0 45 45)" fill-opacity=".78"/><rect x="18.11" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(10.142857142857142 48.70970596945512 45)" fill-opacity=".78"/><rect x="21.08" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(20.285714285714285 51.68465917510166 45)" fill-opacity=".78"/><rect x="22.74" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(30.428571428571427 53.335633649154595 45)" fill-opacity=".78"/><rect x="22.74" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(40.57142857142857 53.335633649154595 45)" fill-opacity=".78"/><rect x="21.08" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(50.714285714285715 51.68465917510166 45)" fill-opacity=".78"/><rect x="18.11" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(60.857142857142854 48.70970596945512 45)" fill-opacity=".78"/><rect x="14.4" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(71 45 45)" fill-opacity=".78"/><rect x="10.69" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(81.14285714285714 41.29029403054488 45)" fill-opacity=".78"/><rect x="7.72" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(91.28571428571429 38.31534082489834 45)" fill-opacity=".78"/><rect x="6.06" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(101.42857142857143 36.664366350845405 45)" fill-opacity=".78"/><rect x="6.06" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(111.57142857142857 36.664366350845405 45)" fill-opacity=".78"/><rect x="7.72" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(121.71428571428571 38.31534082489834 45)" fill-opacity=".78"/><rect x="10.69" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(131.85714285714286 41.29029403054488 45)" fill-opacity=".78"/><rect x="14.4" y="33.75" width="61.2" height="22.5" rx="0" fill="#ad7041" transform="rotate(142 45 45)" fill-opacity=".78"/>
+      </g>
+    </g><g data-id="assembly8" tabindex="0" role="button" aria-label="조각 2" aria-pressed="false" transform="translate(1000 396) rotate(0)" color="#c3aff5"
+    fill="none" stroke="currentColor" stroke-width="2.84">
+      <g transform="translate(-45 -45)">
+        <rect x="-1" y="-1" width="92" height="92" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="90" height="90" rx="2.6999999999999997" fill="#343c41" stroke-dasharray="10.799999999999999 4.5"/><rect x="0" y="0" width="90" height="90" rx="0" fill="#d8d6cd" transform="rotate(0 45 45)" fill-opacity=".78"/><rect x="2.7" y="2.7" width="84.6" height="84.6" rx="0" fill="#f4f2e9" transform="rotate(0 45 45)" fill-opacity=".78"/><rect x="27.9" y="87.3" width="34.2" height="1.8" rx="0" fill="#a39164" transform="rotate(0 45 88.2)" fill-opacity=".78"/><rect x="14.4" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(33 45 45)" fill-opacity=".78"/><rect x="18.11" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(43.14285714285714 48.70970596945512 45)" fill-opacity=".78"/><rect x="21.08" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(53.285714285714285 51.68465917510166 45)" fill-opacity=".78"/><rect x="22.74" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(63.42857142857143 53.335633649154595 45)" fill-opacity=".78"/><rect x="22.74" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(73.57142857142857 53.335633649154595 45)" fill-opacity=".78"/><rect x="21.08" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(83.71428571428572 51.68465917510166 45)" fill-opacity=".78"/><rect x="18.11" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(93.85714285714286 48.70970596945512 45)" fill-opacity=".78"/><rect x="14.4" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(104 45 45)" fill-opacity=".78"/><rect x="10.69" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(114.14285714285714 41.29029403054488 45)" fill-opacity=".78"/><rect x="7.72" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(124.28571428571429 38.31534082489834 45)" fill-opacity=".78"/><rect x="6.06" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(134.42857142857144 36.664366350845405 45)" fill-opacity=".78"/><rect x="6.06" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(144.57142857142856 36.664366350845405 45)" fill-opacity=".78"/><rect x="7.72" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(154.71428571428572 38.31534082489834 45)" fill-opacity=".78"/><rect x="10.69" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(164.85714285714286 41.29029403054488 45)" fill-opacity=".78"/><rect x="14.4" y="33.75" width="61.2" height="22.5" rx="0" fill="#33625a" transform="rotate(175 45 45)" fill-opacity=".78"/>
+      </g>
+    </g><g data-id="chair1" tabindex="0" role="button" aria-label="의자" aria-pressed="false" transform="translate(750 450) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="2.84">
+      <g transform="translate(-25 -25)">
+        <rect x="-1" y="-1" width="52" height="52" rx="0" fill="transparent" stroke="none"/><rect x="2.25" y="5" width="45.5" height="44" rx="8" fill="#343c41" /><rect x="0.5" y="1.25" width="49" height="10.25" rx="5" fill="#414b50" /><path d="M10 41.5L40 41.5" opacity=".4"/>
+      </g>
+    </g><g data-id="shelf1" tabindex="0" role="button" aria-label="서가" aria-pressed="false" transform="translate(100 600) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="2.84">
+      <g transform="translate(-50 -50)">
+        <rect x="-1" y="-1" width="102" height="102" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="100" height="100" rx="2" fill="#343c41" /><path d="M8.33 0L8.33 100" opacity=".58"/><path d="M25 0L25 100" opacity=".58"/><path d="M41.67 0L41.67 100" opacity=".58"/><path d="M58.33 0L58.33 100" opacity=".58"/><path d="M75 0L75 100" opacity=".58"/><path d="M91.67 0L91.67 100" opacity=".58"/>
+      </g>
+    </g><g data-id="plant1" tabindex="0" role="button" aria-label="식물" aria-pressed="false" transform="translate(100 100) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="2.84">
+      <g transform="translate(-25 -25)">
+        <rect x="-1" y="-1" width="52" height="52" rx="0" fill="transparent" stroke="none"/><g transform="translate(25 25) scale(0.8333333333333334 0.8333333333333334)" stroke="#abc7ad">
+              <circle cx="0" cy="0" r="15" fill="#293d34"/>
+              <path d="M0 1 Q-10 -14 0 -24 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(0)"/><path d="M0 1 Q-10 -14 0 -29 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(51.43)"/><path d="M0 1 Q-10 -14 0 -24 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(102.86)"/><path d="M0 1 Q-10 -14 0 -29 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(154.29)"/><path d="M0 1 Q-10 -14 0 -24 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(205.71)"/><path d="M0 1 Q-10 -14 0 -29 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(257.14)"/><path d="M0 1 Q-10 -14 0 -24 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(308.57)"/>
+              <circle cx="0" cy="0" r="4" fill="#53685f"/></g>
+      </g>
+    </g><g data-id="column1" tabindex="0" role="button" aria-label="기둥" aria-pressed="false" transform="translate(100 700) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="2.84">
+      <g transform="translate(-25 -25)">
+        <rect x="-1" y="-1" width="52" height="52" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="50" height="50" rx="2" fill="#8599a1" /><path d="M0 0L50 50" opacity=".58"/><path d="M0 50L50 0" opacity=".58"/>
+      </g>
+    </g><g data-id="bench1" tabindex="0" role="button" aria-label="벤치 1" aria-pressed="false" transform="translate(750 711) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="2.84">
+      <g transform="translate(-97.5 -28)">
+        <rect x="-1" y="-1" width="197" height="58" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="195" height="56" rx="1.9600000000000002" fill="#343c41" /><path d="M3.9 14L191.1 14" opacity=".58"/><path d="M3.9 28L191.1 28" opacity=".58"/><path d="M3.9 42L191.1 42" opacity=".58"/>
+      </g>
+    </g>
+    <g fill="none" stroke="#9df1ca" stroke-width="1.8181818181818183" font-weight="500" opacity=".88">
+    <g transform="translate(0 0)"><path d="M0 -90.55L1500 -90.55" /><path d="M0 -24.64L0 -111" opacity=".48"/><path d="M-11.36 -79.18L11.36 -101.91" stroke-width="3.181818181818182"/><path d="M1500 -24.64L1500 -111" opacity=".48"/><path d="M1488.64 -79.18L1511.36 -101.91" stroke-width="3.181818181818182"/><text x="750" y="-106.45"
+       text-anchor="middle" font-size="38.64" fill="#9df1ca" stroke="none">15000</text></g>
+    <g transform="translate(0 900)"><path d="M0 90.55L1500 90.55" /><path d="M0 24.64L0 111" opacity=".48"/><path d="M-11.36 101.91L11.36 79.18" stroke-width="3.181818181818182"/><path d="M1350 24.64L1350 111" opacity=".48"/><path d="M1338.64 101.91L1361.36 79.18" stroke-width="3.181818181818182"/><path d="M1450 24.64L1450 111" opacity=".48"/><path d="M1438.64 101.91L1461.36 79.18" stroke-width="3.181818181818182"/><path d="M1500 24.64L1500 111" opacity=".48"/><path d="M1488.64 101.91L1511.36 79.18" stroke-width="3.181818181818182"/><text x="675" y="74.64"
+       text-anchor="middle" font-size="38.64" fill="#9df1ca" stroke="none">13500</text><text x="1400" y="74.64"
+       text-anchor="middle" font-size="33.22" fill="#9df1ca" stroke="none">1000</text></g>
+    <g transform="translate(0 900) rotate(-90)">
+      <g transform="translate(0 0)"><path d="M0 -90.55L900 -90.55" /><path d="M0 -24.64L0 -111" opacity=".48"/><path d="M-11.36 -79.18L11.36 -101.91" stroke-width="3.181818181818182"/><path d="M900 -24.64L900 -111" opacity=".48"/><path d="M888.64 -79.18L911.36 -101.91" stroke-width="3.181818181818182"/><text x="450" y="-106.45"
+       text-anchor="middle" font-size="38.64" fill="#9df1ca" stroke="none">9000</text></g>
+      
+    </g>
+  </g>
+  </svg>

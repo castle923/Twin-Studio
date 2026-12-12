@@ -1,0 +1,13 @@
+node_modules/
+*.log
+*.tmp
+Unreal/Saved/
+Unreal/Intermediate/
+Unreal/DerivedDataCache/
+Unreal/Binaries/
+.local/
+**/__pycache__/
+assets/
+scenes/saved-*.json
+scenes/current.json
+exports/20*/

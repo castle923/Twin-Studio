@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="plan-svg" id="cad1" data-plan="editor"
+    viewBox="-319.2 -319.2 5638.4 3739.6" width="100%" height="100%" preserveAspectRatio="xMidYMid meet"
+    style="display:block;user-select:none;touch-action:none;background:#181b1e;font-family:inherit;font-variant-numeric:tabular-nums"
+    stroke-linejoin="round" stroke-linecap="round"
+    role="group" aria-label="주방 평면도 · 치수 단위 mm">
+    <defs>
+    <pattern id="cad1-grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" stroke="#839299" opacity=".23" stroke-width="6.669999999999999" fill="none"/>
+      <path d="M10 0V50M20 0V50M30 0V50M40 0V50M0 10H50M0 20H50M0 30H50M0 40H50"
+        stroke="#839299" opacity=".065" stroke-width="2.852"/>
+    </pattern>
+  </defs>
+  <style>
+    #cad1 [data-id] { cursor:grab }
+    #cad1 [data-id]:is(:hover,:focus-visible) {color:#9df1ca; outline:none}
+    #cad1 [data-id]:active {cursor:grabbing}
+  </style>
+  <rect x="0" y="0" width="5000" height="3000" rx="0" fill="#1c2023" />
+  <rect x="-10000" y="-10000" width="20000" height="20000" rx="0" fill="url(#cad1-grid)" /><path fill="#abb5b8" fill-rule="evenodd"
+    d="M-11 -11H5011V3011H-11Z M0 0H5000V3000H0Z"/>
+    <g data-id="window1" tabindex="0" role="button" aria-label="창문 1" aria-pressed="false" transform="translate(718.75 0) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-310 -6)">
+        <rect x="-1" y="-1" width="622" height="14" rx="0" fill="transparent" stroke="none"/><rect x="-0.1" y="-6" width="620.2" height="13" rx="0" fill="#1c2023" stroke="none"/><rect x="0" y="-5" width="620" height="11" rx="0" fill="#42575f" /><path d="M0 0.5L620 0.5" /><path d="M310 -5L310 6" />
+      </g>
+    </g><g data-id="window2" tabindex="0" role="button" aria-label="창문 2" aria-pressed="false" transform="translate(1906.25 0) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-310 -6)">
+        <rect x="-1" y="-1" width="622" height="14" rx="0" fill="transparent" stroke="none"/><rect x="-0.1" y="-6" width="620.2" height="13" rx="0" fill="#1c2023" stroke="none"/><rect x="0" y="-5" width="620" height="11" rx="0" fill="#42575f" /><path d="M0 0.5L620 0.5" /><path d="M310 -5L310 6" />
+      </g>
+    </g><g data-id="window3" tabindex="0" role="button" aria-label="창문 3" aria-pressed="false" transform="translate(3093.75 0) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-310 -6)">
+        <rect x="-1" y="-1" width="622" height="14" rx="0" fill="transparent" stroke="none"/><rect x="-0.1" y="-6" width="620.2" height="13" rx="0" fill="#1c2023" stroke="none"/><rect x="0" y="-5" width="620" height="11" rx="0" fill="#42575f" /><path d="M0 0.5L620 0.5" /><path d="M310 -5L310 6" />
+      </g>
+    </g><g data-id="window4" tabindex="0" role="button" aria-label="창문 4" aria-pressed="false" transform="translate(4281.25 0) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-310 -6)">
+        <rect x="-1" y="-1" width="622" height="14" rx="0" fill="transparent" stroke="none"/><rect x="-0.1" y="-6" width="620.2" height="13" rx="0" fill="#1c2023" stroke="none"/><rect x="0" y="-5" width="620" height="11" rx="0" fill="#42575f" /><path d="M0 0.5L620 0.5" /><path d="M310 -5L310 6" />
+      </g>
+    </g><g data-id="door1" tabindex="0" role="button" aria-label="출입문 1" aria-pressed="false" transform="translate(1150 3000) rotate(180)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-180 -6)">
+        <rect x="-1" y="-1" width="362" height="14" rx="0" fill="transparent" stroke="none"/><rect x="0" y="-6" width="360" height="13" rx="0" fill="#1c2023" stroke="none"/><path d="M0 -5L0 6" /><path d="M360 -5L360 6" /><rect x="0" y="6" width="4" height="360" rx="0" fill="#343c41" /><path d="M360 6 A360 360 0 0 1 0 366" stroke-opacity=".72"/>
+      </g>
+    </g><g data-id="door2" tabindex="0" role="button" aria-label="출입문 2" aria-pressed="false" transform="translate(3900 3000) rotate(180)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-180 -6)">
+        <rect x="-1" y="-1" width="362" height="14" rx="0" fill="transparent" stroke="none"/><rect x="0" y="-6" width="360" height="13" rx="0" fill="#1c2023" stroke="none"/><path d="M0 -5L0 6" /><path d="M360 -5L360 6" /><rect x="0" y="6" width="4" height="360" rx="0" fill="#343c41" /><path d="M360 6 A360 360 0 0 1 0 366" stroke-opacity=".72"/>
+      </g>
+    </g><g data-id="conveyor1" tabindex="0" role="button" aria-label="컨베이어 1" aria-pressed="false" transform="translate(2050 546.67) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-1420 -102)">
+        <rect x="-1" y="-1" width="2842" height="206" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="2840" height="204" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="machine1" tabindex="0" role="button" aria-label="생산 설비 1" aria-pressed="false" transform="translate(304 546.67) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-125 -107.5)">
+        <rect x="-1" y="-1" width="252" height="217" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="250" height="215" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="robot1" tabindex="0" role="button" aria-label="산업용 로봇 1" aria-pressed="false" transform="translate(2050 310.67) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-80 -80)">
+        <rect x="-1" y="-1" width="162" height="162" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="160" height="160" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="robot2" tabindex="0" role="button" aria-label="산업용 로봇 2" aria-pressed="false" transform="translate(2050 782.67) rotate(180)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-80 -80)">
+        <rect x="-1" y="-1" width="162" height="162" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="160" height="160" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="car1" tabindex="0" role="button" aria-label="자동차 1" aria-pressed="false" transform="translate(1810 546.67) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-213 -90)">
+        <rect x="-1" y="-1" width="428" height="182" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="426" height="180" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="conveyor2" tabindex="0" role="button" aria-label="컨베이어 2" aria-pressed="false" transform="translate(2050 1340) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-1420 -102)">
+        <rect x="-1" y="-1" width="2842" height="206" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="2840" height="204" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="machine2" tabindex="0" role="button" aria-label="생산 설비 2" aria-pressed="false" transform="translate(304 1340) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-125 -107.5)">
+        <rect x="-1" y="-1" width="252" height="217" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="250" height="215" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="robot3" tabindex="0" role="button" aria-label="산업용 로봇 3" aria-pressed="false" transform="translate(2050 1104) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-80 -80)">
+        <rect x="-1" y="-1" width="162" height="162" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="160" height="160" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="robot4" tabindex="0" role="button" aria-label="산업용 로봇 4" aria-pressed="false" transform="translate(2050 1576) rotate(180)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-80 -80)">
+        <rect x="-1" y="-1" width="162" height="162" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="160" height="160" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="car2" tabindex="0" role="button" aria-label="자동차 2" aria-pressed="false" transform="translate(2050 1340) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-213 -90)">
+        <rect x="-1" y="-1" width="428" height="182" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="426" height="180" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="conveyor3" tabindex="0" role="button" aria-label="컨베이어 3" aria-pressed="false" transform="translate(2050 2133.33) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-1420 -102)">
+        <rect x="-1" y="-1" width="2842" height="206" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="2840" height="204" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="machine3" tabindex="0" role="button" aria-label="생산 설비 3" aria-pressed="false" transform="translate(304 2133.33) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-125 -107.5)">
+        <rect x="-1" y="-1" width="252" height="217" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="250" height="215" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="robot5" tabindex="0" role="button" aria-label="산업용 로봇 5" aria-pressed="false" transform="translate(2050 1897.33) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-80 -80)">
+        <rect x="-1" y="-1" width="162" height="162" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="160" height="160" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="robot6" tabindex="0" role="button" aria-label="산업용 로봇 6" aria-pressed="false" transform="translate(2050 2369.33) rotate(180)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-80 -80)">
+        <rect x="-1" y="-1" width="162" height="162" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="160" height="160" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="car3" tabindex="0" role="button" aria-label="자동차 3" aria-pressed="false" transform="translate(2290 2133.33) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-213 -90)">
+        <rect x="-1" y="-1" width="428" height="182" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="426" height="180" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="partition1" tabindex="0" role="button" aria-label="파티션 1" aria-pressed="false" transform="translate(3660 630) rotate(90)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-465 -6)">
+        <rect x="-1" y="-1" width="932" height="14" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="930" height="12" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="partition2" tabindex="0" role="button" aria-label="파티션 2" aria-pressed="false" transform="translate(3660 2370) rotate(90)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-465 -6)">
+        <rect x="-1" y="-1" width="932" height="14" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="930" height="12" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack1" tabindex="0" role="button" aria-label="적재 랙 1" aria-pressed="false" transform="translate(4075 343.33) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack2" tabindex="0" role="button" aria-label="적재 랙 2" aria-pressed="false" transform="translate(4625 343.33) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack3" tabindex="0" role="button" aria-label="적재 랙 3" aria-pressed="false" transform="translate(4075 660) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack4" tabindex="0" role="button" aria-label="적재 랙 4" aria-pressed="false" transform="translate(4625 660) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack5" tabindex="0" role="button" aria-label="적재 랙 5" aria-pressed="false" transform="translate(4075 976.67) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack6" tabindex="0" role="button" aria-label="적재 랙 6" aria-pressed="false" transform="translate(4625 976.67) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack7" tabindex="0" role="button" aria-label="적재 랙 7" aria-pressed="false" transform="translate(4075 1293.33) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack8" tabindex="0" role="button" aria-label="적재 랙 8" aria-pressed="false" transform="translate(4625 1293.33) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack9" tabindex="0" role="button" aria-label="적재 랙 9" aria-pressed="false" transform="translate(4075 1610) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack10" tabindex="0" role="button" aria-label="적재 랙 10" aria-pressed="false" transform="translate(4625 1610) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack11" tabindex="0" role="button" aria-label="적재 랙 11" aria-pressed="false" transform="translate(4075 1926.67) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="rack12" tabindex="0" role="button" aria-label="적재 랙 12" aria-pressed="false" transform="translate(4625 1926.67) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-130 -57.5)">
+        <rect x="-1" y="-1" width="262" height="117" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="260" height="115" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="crate1" tabindex="0" role="button" aria-label="물류 상자 1" aria-pressed="false" transform="translate(3899 2315) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-45 -45)">
+        <rect x="-1" y="-1" width="92" height="92" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="90" height="90" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="crate2" tabindex="0" role="button" aria-label="물류 상자 2" aria-pressed="false" transform="translate(4117 2315) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-45 -45)">
+        <rect x="-1" y="-1" width="92" height="92" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="90" height="90" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="crate3" tabindex="0" role="button" aria-label="물류 상자 3" aria-pressed="false" transform="translate(4335 2315) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-45 -45)">
+        <rect x="-1" y="-1" width="92" height="92" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="90" height="90" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="crate4" tabindex="0" role="button" aria-label="물류 상자 4" aria-pressed="false" transform="translate(4553 2315) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-45 -45)">
+        <rect x="-1" y="-1" width="92" height="92" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="90" height="90" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="crate5" tabindex="0" role="button" aria-label="물류 상자 5" aria-pressed="false" transform="translate(4771 2315) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-45 -45)">
+        <rect x="-1" y="-1" width="92" height="92" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="90" height="90" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="column1" tabindex="0" role="button" aria-label="기둥 1" aria-pressed="false" transform="translate(500 70) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-36 -36)">
+        <rect x="-1" y="-1" width="74" height="74" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="72" height="72" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="column2" tabindex="0" role="button" aria-label="기둥 2" aria-pressed="false" transform="translate(1500 70) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-36 -36)">
+        <rect x="-1" y="-1" width="74" height="74" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="72" height="72" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="column3" tabindex="0" role="button" aria-label="기둥 3" aria-pressed="false" transform="translate(2500 70) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-36 -36)">
+        <rect x="-1" y="-1" width="74" height="74" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="72" height="72" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="column4" tabindex="0" role="button" aria-label="기둥 4" aria-pressed="false" transform="translate(3500 70) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-36 -36)">
+        <rect x="-1" y="-1" width="74" height="74" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="72" height="72" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="column5" tabindex="0" role="button" aria-label="기둥 5" aria-pressed="false" transform="translate(4500 70) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-36 -36)">
+        <rect x="-1" y="-1" width="74" height="74" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="72" height="72" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="agv1" tabindex="0" role="button" aria-label="자율주행 운반 로봇 1" aria-pressed="false" transform="translate(760 2765) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-73 -45)">
+        <rect x="-1" y="-1" width="148" height="92" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="146" height="90" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="agv2" tabindex="0" role="button" aria-label="자율주행 운반 로봇 2" aria-pressed="false" transform="translate(1920 2765) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-73 -45)">
+        <rect x="-1" y="-1" width="148" height="92" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="146" height="90" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="agv3" tabindex="0" role="button" aria-label="자율주행 운반 로봇 3" aria-pressed="false" transform="translate(3080 2765) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-73 -45)">
+        <rect x="-1" y="-1" width="148" height="92" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="146" height="90" rx="1" fill="#343c41" />
+      </g>
+    </g><g data-id="agv4" tabindex="0" role="button" aria-label="자율주행 운반 로봇 4" aria-pressed="false" transform="translate(4240 2765) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="5.75">
+      <g transform="translate(-73 -45)">
+        <rect x="-1" y="-1" width="148" height="92" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="146" height="90" rx="1" fill="#343c41" />
+      </g>
+    </g>
+    <g fill="none" stroke="#9df1ca" stroke-width="3.6799999999999997" font-weight="500" opacity=".88">
+    <g transform="translate(0 0)"><path d="M0 -172L5000 -172" /><path d="M0 -38.6L0 -213.4" opacity=".48"/><path d="M-23 -149L23 -195" stroke-width="6.4399999999999995"/><path d="M5000 -38.6L5000 -213.4" opacity=".48"/><path d="M4977 -149L5023 -195" stroke-width="6.4399999999999995"/><text x="2500" y="-204.2"
+       text-anchor="middle" font-size="78.2" fill="#9df1ca" stroke="none">50000</text></g>
+    <g transform="translate(0 3000)"><path d="M0 172L5000 172" /><path d="M0 38.6L0 213.4" opacity=".48"/><path d="M-23 195L23 149" stroke-width="6.4399999999999995"/><path d="M970 38.6L970 213.4" opacity=".48"/><path d="M947 195L993 149" stroke-width="6.4399999999999995"/><path d="M1330 38.6L1330 213.4" opacity=".48"/><path d="M1307 195L1353 149" stroke-width="6.4399999999999995"/><path d="M3720 38.6L3720 213.4" opacity=".48"/><path d="M3697 195L3743 149" stroke-width="6.4399999999999995"/><path d="M4080 38.6L4080 213.4" opacity=".48"/><path d="M4057 195L4103 149" stroke-width="6.4399999999999995"/><path d="M5000 38.6L5000 213.4" opacity=".48"/><path d="M4977 195L5023 149" stroke-width="6.4399999999999995"/><text x="485" y="139.8"
+       text-anchor="middle" font-size="78.2" fill="#9df1ca" stroke="none">9700</text><text x="1150" y="139.8"
+       text-anchor="middle" font-size="78.2" fill="#9df1ca" stroke="none">3600</text><text x="2525" y="139.8"
+       text-anchor="middle" font-size="78.2" fill="#9df1ca" stroke="none">23900</text><text x="3900" y="139.8"
+       text-anchor="middle" font-size="78.2" fill="#9df1ca" stroke="none">3600</text><text x="4540" y="139.8"
+       text-anchor="middle" font-size="78.2" fill="#9df1ca" stroke="none">9200</text></g>
+    <g transform="translate(0 3000) rotate(-90)">
+      <g transform="translate(0 0)"><path d="M0 -172L3000 -172" /><path d="M0 -38.6L0 -213.4" opacity=".48"/><path d="M-23 -149L23 -195" stroke-width="6.4399999999999995"/><path d="M3000 -38.6L3000 -213.4" opacity=".48"/><path d="M2977 -149L3023 -195" stroke-width="6.4399999999999995"/><text x="1500" y="-204.2"
+       text-anchor="middle" font-size="78.2" fill="#9df1ca" stroke="none">30000</text></g>
+      
+    </g>
+  </g>
+  </svg>

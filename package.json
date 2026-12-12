@@ -1,0 +1,1 @@
+{"name":"twin-studio","version":"0.2.0","private":true,"type":"module","scripts":{"start":"node server.mjs","test":"node --test tests/*.test.mjs","vendor":"node scripts/vendor.mjs"},"dependencies":{"@fontsource-variable/manrope":"5.3.2","@fontsource-variable/pretendard":"5.2.2","lucide":"1.91.0","three":"0.187.0"},"devDependencies":{"gltf-validator":"2.0.0-dev.3.10"}}

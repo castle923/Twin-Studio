@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="plan-svg" id="cad3" data-plan="editor"
+    viewBox="-78 -78 816 738" width="100%" height="100%" preserveAspectRatio="xMidYMid meet"
+    style="display:block;user-select:none;touch-action:none;background:#181b1e;font-family:inherit;font-variant-numeric:tabular-nums"
+    stroke-linejoin="round" stroke-linecap="round"
+    role="group" aria-label="주방 평면도 · 치수 단위 mm">
+    <defs>
+    <pattern id="cad3-grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" stroke="#839299" opacity=".23" stroke-width="1.45" fill="none"/>
+      <path d="M10 0V50M20 0V50M30 0V50M40 0V50M0 10H50M0 20H50M0 30H50M0 40H50"
+        stroke="#839299" opacity=".065" stroke-width="0.62"/>
+    </pattern>
+  </defs>
+  <style>
+    #cad3 [data-id] { cursor:grab }
+    #cad3 [data-id]:is(:hover,:focus-visible) {color:#9df1ca; outline:none}
+    #cad3 [data-id]:active {cursor:grabbing}
+  </style>
+  <rect x="0" y="0" width="660" height="560" rx="0" fill="#1c2023" />
+  <rect x="-10000" y="-10000" width="20000" height="20000" rx="0" fill="url(#cad3-grid)" /><path fill="#abb5b8" fill-rule="evenodd"
+    d="M-11 -11H671V571H-11Z M0 0H660V560H0Z"/>
+    <g data-id="window" tabindex="0" role="button" aria-label="창문" aria-pressed="false" transform="translate(660 242) rotate(90)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-135 -6)">
+        <rect x="-1" y="-1" width="272" height="14" rx="0" fill="transparent" stroke="none"/><rect x="-0.1" y="-6" width="270.2" height="13" rx="0" fill="#1c2023" stroke="none"/><rect x="0" y="-5" width="270" height="11" rx="0" fill="#42575f" /><path d="M0 0.5L270 0.5" /><path d="M135 -5L135 6" />
+      </g>
+    </g><g data-id="door" tabindex="0" role="button" aria-label="출입문" aria-pressed="false" transform="translate(112 560) rotate(180)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-47 -6)">
+        <rect x="-1" y="-1" width="96" height="14" rx="0" fill="transparent" stroke="none"/><rect x="0" y="-6" width="94" height="13" rx="0" fill="#1c2023" stroke="none"/><path d="M0 -5L0 6" /><path d="M94 -5L94 6" /><rect x="0" y="6" width="4" height="94" rx="0" fill="#343c41" /><path d="M94 6 A94 94 0 0 1 0 100" stroke-opacity=".72"/>
+      </g>
+    </g><g data-id="fridge" tabindex="0" role="button" aria-label="냉장고" aria-pressed="false" transform="translate(86 36) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-46 -36)">
+        <rect x="-1" y="-1" width="94" height="74" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="92" height="72" rx="4" fill="#343c41" /><path d="M0 61.92L92 61.92" /><path d="M46 61.92L46 72" /><path d="M16.56 67.68L36.8 67.68" /><path d="M55.2 67.68L75.44 67.68" /><path d="M11.04 8.64L80.96 53.28" opacity=".22"/><path d="M80.96 8.64L11.04 53.28" opacity=".22"/>
+      </g>
+    </g><g data-id="cabinet" tabindex="0" role="button" aria-label="주방 수납장" aria-pressed="false" transform="translate(340 32) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-208 -32)">
+        <rect x="-1" y="-1" width="418" height="66" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="416" height="64" rx="1" fill="#343c41" /><rect x="1" y="1" width="414" height="8.32" rx="0" fill="#414b50" stroke="none"/><path d="M59.43 0L59.43 64" opacity=".62"/><path d="M118.86 0L118.86 64" opacity=".62"/><path d="M178.29 0L178.29 64" opacity=".62"/><path d="M237.71 0L237.71 64" opacity=".62"/><path d="M297.14 0L297.14 64" opacity=".62"/><path d="M356.57 0L356.57 64" opacity=".62"/><path d="M0 58.88L416 58.88" opacity=".62"/><path d="M22.58 61.76L36.85 61.76" /><path d="M82.01 61.76L96.27 61.76" /><path d="M141.44 61.76L155.7 61.76" /><path d="M200.87 61.76L215.13 61.76" /><path d="M260.3 61.76L274.56 61.76" /><path d="M319.73 61.76L333.99 61.76" /><path d="M379.15 61.76L393.42 61.76" />
+      </g>
+    </g><g data-id="plant" tabindex="0" role="button" aria-label="화분" aria-pressed="false" transform="translate(598 67) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-28 -28)">
+        <rect x="-1" y="-1" width="58" height="58" rx="0" fill="transparent" stroke="none"/><g transform="translate(28 28) scale(0.9333333333333333 0.9333333333333333)" stroke="#abc7ad">
+              <circle cx="0" cy="0" r="15" fill="#293d34"/>
+              <path d="M0 1 Q-10 -14 0 -24 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(0)"/><path d="M0 1 Q-10 -14 0 -29 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(51.43)"/><path d="M0 1 Q-10 -14 0 -24 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(102.86)"/><path d="M0 1 Q-10 -14 0 -29 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(154.29)"/><path d="M0 1 Q-10 -14 0 -24 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(205.71)"/><path d="M0 1 Q-10 -14 0 -29 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(257.14)"/><path d="M0 1 Q-10 -14 0 -24 Q11 -14 0 1"
+                fill="#374e45" transform="rotate(308.57)"/>
+              <circle cx="0" cy="0" r="4" fill="#53685f"/></g>
+      </g>
+    </g><g data-id="table" tabindex="0" role="button" aria-label="식탁" aria-pressed="false" transform="translate(337 337) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-108 -48)">
+        <rect x="-1" y="-1" width="218" height="98" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="216" height="96" rx="6" fill="#343c41" /><rect x="4" y="4" width="208" height="88" rx="3" fill="none" opacity=".62"/><circle cx="10" cy="10" r="2.7" opacity=".44"/><circle cx="206" cy="10" r="2.7" opacity=".44"/><circle cx="10" cy="86" r="2.7" opacity=".44"/><circle cx="206" cy="86" r="2.7" opacity=".44"/>
+      </g>
+    </g><g data-id="chair1" tabindex="0" role="button" aria-label="의자 1" aria-pressed="false" transform="translate(265 262) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-24 -26)">
+        <rect x="-1" y="-1" width="50" height="54" rx="0" fill="transparent" stroke="none"/><rect x="2.16" y="5.2" width="43.68" height="45.76" rx="8" fill="#343c41" /><rect x="0.48" y="1.3" width="47.04" height="10.66" rx="5" fill="#414b50" /><path d="M9.6 43.16L38.4 43.16" opacity=".4"/>
+      </g>
+    </g><g data-id="chair2" tabindex="0" role="button" aria-label="의자 2" aria-pressed="false" transform="translate(337 262) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-24 -26)">
+        <rect x="-1" y="-1" width="50" height="54" rx="0" fill="transparent" stroke="none"/><rect x="2.16" y="5.2" width="43.68" height="45.76" rx="8" fill="#343c41" /><rect x="0.48" y="1.3" width="47.04" height="10.66" rx="5" fill="#414b50" /><path d="M9.6 43.16L38.4 43.16" opacity=".4"/>
+      </g>
+    </g><g data-id="chair3" tabindex="0" role="button" aria-label="의자 3" aria-pressed="false" transform="translate(409 262) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-24 -26)">
+        <rect x="-1" y="-1" width="50" height="54" rx="0" fill="transparent" stroke="none"/><rect x="2.16" y="5.2" width="43.68" height="45.76" rx="8" fill="#343c41" /><rect x="0.48" y="1.3" width="47.04" height="10.66" rx="5" fill="#414b50" /><path d="M9.6 43.16L38.4 43.16" opacity=".4"/>
+      </g>
+    </g><g data-id="chair4" tabindex="0" role="button" aria-label="의자 4" aria-pressed="false" transform="translate(265 412) rotate(180)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-24 -26)">
+        <rect x="-1" y="-1" width="50" height="54" rx="0" fill="transparent" stroke="none"/><rect x="2.16" y="5.2" width="43.68" height="45.76" rx="8" fill="#343c41" /><rect x="0.48" y="1.3" width="47.04" height="10.66" rx="5" fill="#414b50" /><path d="M9.6 43.16L38.4 43.16" opacity=".4"/>
+      </g>
+    </g><g data-id="chair5" tabindex="0" role="button" aria-label="의자 5" aria-pressed="false" transform="translate(337 412) rotate(180)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-24 -26)">
+        <rect x="-1" y="-1" width="50" height="54" rx="0" fill="transparent" stroke="none"/><rect x="2.16" y="5.2" width="43.68" height="45.76" rx="8" fill="#343c41" /><rect x="0.48" y="1.3" width="47.04" height="10.66" rx="5" fill="#414b50" /><path d="M9.6 43.16L38.4 43.16" opacity=".4"/>
+      </g>
+    </g><g data-id="chair6" tabindex="0" role="button" aria-label="의자 6" aria-pressed="false" transform="translate(409 412) rotate(180)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-24 -26)">
+        <rect x="-1" y="-1" width="50" height="54" rx="0" fill="transparent" stroke="none"/><rect x="2.16" y="5.2" width="43.68" height="45.76" rx="8" fill="#343c41" /><rect x="0.48" y="1.3" width="47.04" height="10.66" rx="5" fill="#414b50" /><path d="M9.6 43.16L38.4 43.16" opacity=".4"/>
+      </g>
+    </g><g data-id="cooktop" tabindex="0" role="button" aria-label="인덕션" aria-pressed="false" transform="translate(218 31) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-35 -24.5)">
+        <rect x="-1" y="-1" width="72" height="51" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="70" height="49" rx="3" fill="#1c2023" /><circle cx="19.25" cy="12.5" r="6.22" /><circle cx="50.75" cy="12.5" r="8.67" /><circle cx="19.25" cy="34.3" r="8.67" /><circle cx="50.75" cy="34.3" r="6.22" />
+      </g>
+    </g><g data-id="sink" tabindex="0" role="button" aria-label="싱크볼" aria-pressed="false" transform="translate(435 31) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-37 -23)">
+        <rect x="-1" y="-1" width="76" height="48" rx="0" fill="transparent" stroke="none"/><rect x="0" y="0" width="74" height="46" rx="4" fill="#414b50" /><rect x="5.18" y="6.9" width="63.64" height="34.96" rx="6" fill="#1c2023" /><circle cx="37" cy="28.98" r="2.94" opacity=".62"/><rect x="35.15" y="2.76" width="3.7" height="12.88" rx="1" fill="#414b50" />
+      </g>
+    </g><g data-id="pendant" tabindex="0" role="button" aria-label="펜던트 조명" aria-pressed="false" transform="translate(337 337) rotate(0)" color="#d8e1e3"
+    fill="none" stroke="currentColor" stroke-width="1.25">
+      <g transform="translate(-42.5 -23)">
+        <ellipse cx="42.5" cy="23" rx="40.8" ry="22.08" stroke-dasharray="5 4"
+                stroke-opacity="0.72" pointer-events="stroke"/>
+      </g>
+    </g>
+    <g fill="none" stroke="#9df1ca" stroke-width="0.8" font-weight="500" opacity=".88">
+    <g transform="translate(0 0)"><path d="M0 -46L660 -46" /><path d="M0 -17L0 -55" opacity=".48"/><path d="M-5 -41L5 -51" stroke-width="1.4"/><path d="M660 -17L660 -55" opacity=".48"/><path d="M655 -41L665 -51" stroke-width="1.4"/><text x="330" y="-53"
+       text-anchor="middle" font-size="17" fill="#9df1ca" stroke="none">6600</text></g>
+    <g transform="translate(0 560)"><path d="M0 46L660 46" /><path d="M0 17L0 55" opacity=".48"/><path d="M-5 51L5 41" stroke-width="1.4"/><path d="M65 17L65 55" opacity=".48"/><path d="M60 51L70 41" stroke-width="1.4"/><path d="M159 17L159 55" opacity=".48"/><path d="M154 51L164 41" stroke-width="1.4"/><path d="M660 17L660 55" opacity=".48"/><path d="M655 51L665 41" stroke-width="1.4"/><text x="32.5" y="39"
+       text-anchor="middle" font-size="17" fill="#9df1ca" stroke="none">650</text><text x="112" y="39"
+       text-anchor="middle" font-size="17" fill="#9df1ca" stroke="none">940</text><text x="409.5" y="39"
+       text-anchor="middle" font-size="17" fill="#9df1ca" stroke="none">5010</text></g>
+    <g transform="translate(0 560) rotate(-90)">
+      <g transform="translate(0 0)"><path d="M0 -46L560 -46" /><path d="M0 -17L0 -55" opacity=".48"/><path d="M-5 -41L5 -51" stroke-width="1.4"/><path d="M560 -17L560 -55" opacity=".48"/><path d="M555 -41L565 -51" stroke-width="1.4"/><text x="280" y="-53"
+       text-anchor="middle" font-size="17" fill="#9df1ca" stroke="none">5600</text></g>
+      <g transform="translate(0 660)"><path d="M0 46L560 46" /><path d="M0 17L0 55" opacity=".48"/><path d="M-5 51L5 41" stroke-width="1.4"/><path d="M183 17L183 55" opacity=".48"/><path d="M178 51L188 41" stroke-width="1.4"/><path d="M453 17L453 55" opacity=".48"/><path d="M448 51L458 41" stroke-width="1.4"/><path d="M560 17L560 55" opacity=".48"/><path d="M555 51L565 41" stroke-width="1.4"/><text x="91.5" y="39"
+       text-anchor="middle" font-size="17" fill="#9df1ca" stroke="none">1830</text><text x="318" y="39"
+       text-anchor="middle" font-size="17" fill="#9df1ca" stroke="none">2700</text><text x="506.5" y="39"
+       text-anchor="middle" font-size="17" fill="#9df1ca" stroke="none">1070</text></g>
+    </g>
+  </g>
+  </svg>

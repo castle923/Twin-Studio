@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twin Studio · 디지털 트윈</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/addons/"}}</script>
+</head>
+<body>
+<header>
+ <span class="brand"><img src="logo.svg" alt="">Twin Studio</span>
+ <span class="sep"></span>
+ <button id="spaces" class="line" title="공간 선택"><i data-i="layers"></i><span>공간 선택</span><i data-i="chevron-down"></i></button>
+ <button id="rename" title="프로젝트 이름 변경"><span id="name">월넛 다이닝 키친</span><i data-i="pencil"></i></button>
+ <span id="dirty" hidden></span>
+ <span class="space"></span>
+ <button class="ico" id="undo" title="실행 취소 (Ctrl+Z)" disabled><i data-i="undo-2"></i></button>
+ <button class="ico" id="redo" title="다시 실행 (Ctrl+Y)" disabled><i data-i="redo-2"></i></button>
+ <span class="sep"></span>
+ <button class="ico" id="open" title="설계 파일 열기"><i data-i="folder-open"></i></button>
+ <button class="line" id="export" title="내보내기"><i data-i="download"></i><span>내보내기</span></button>
+ <button id="save" class="primary" title="저장 (Ctrl+S)"><i data-i="save"></i><span>저장</span></button>
+</header>
+<main>
+ <section id="main">
+  <div id="stage">
+   <div id="room"></div><div id="plan" hidden></div>
+   <div id="views" class="floating">
+    <button data-view="plan"><i data-i="scan"></i>2D 도면</button>
+    <button data-view="orbit" class="on"><i data-i="box"></i>3D 공간</button>
+    <button data-view="walk"><i data-i="footprints"></i>둘러보기</button>
+   </div>
+   <div class="floating" id="tools">
+    <button class="ico" id="top" title="위에서 보기"><i data-i="panel-top-open"></i></button>
+    <button class="ico" id="resetView" title="시점 초기화"><i data-i="focus"></i></button>
+    <button class="ico" id="expand" title="작업 화면 확대 (F)"><i data-i="maximize"></i></button>
+   </div>
+   <div id="indicator" class="floating"><span class="dot"></span><span id="meter">3D 준비 중</span></div>
+   <button id="minimap" class="floating" title="2D 도면으로 이동"></button>
+   <button id="backdropOff" hidden class="floating">사진 숨기기</button>
+   <div id="guide" class="floating"></div>
+   <button id="warnings" class="floating" hidden></button>
+   <div id="toast" role="status" hidden></div>
+  </div>
+  <div class="promptArea">
+    <div id="quick">
+      <button data-prompt="아일랜드 추가"><i data-i="plus"></i>아일랜드 추가</button>
+      <button data-prompt="밝은 오크로 변경"><i data-i="swatch-book"></i>밝은 오크</button>
+      <button data-prompt="저녁 분위기"><i data-i="moon"></i>저녁 분위기</button>
+    </div>
+    <form id="command">
+      <button type="button" class="ico" id="insert" title="오브젝트 추가 및 모델 검색"><i data-i="plus"></i></button>
+      <button type="button" class="ico" id="photo" title="사진으로 3D 복원 및 설계"><i data-i="image-plus"></i></button>
+      <div class="sep"></div>
+      <input id="prompt" autocomplete="off" maxlength="1500" placeholder="예) 자동차 생산 공장에 컨베이어 3개와 산업용 로봇 6대를 배치해 줘" aria-label="공간 편집 명령">
+      <button type="button" id="ai" aria-pressed="false" title="로컬 Ollama 모델 사용"><i data-i="sparkles"></i>AI</button>
+      <button class="primary ico" id="submit" title="명령 실행"><i data-i="arrow-up"></i></button>
+    </form>
+  </div>
+ </section>
+ <aside>
+   <nav id="tabs"><button data-tab="style" class="on"><i data-i="sliders-horizontal"></i>공간</button><button data-tab="items"><i data-i="layers"></i>오브젝트</button><button data-tab="sim"><i data-i="activity"></i>동작</button></nav>
+   <div id="side"></div>
+   <button id="bench"><i data-i="gauge"></i>성능 측정<span class="space"></span><i data-i="chevron-right"></i></button>
+ </aside>
+</main>
+<footer><img src="logo.svg" alt=""> <span id="stat"></span><span class="space"></span><span id="status">로컬 프로젝트</span><span class="sep"></span><span>WebGL</span></footer>
+<input type="file" id="projectFile" accept=".json,application/json" hidden>
+<dialog id="dialog"><div class="heading"><h2 id="title"></h2><button class="ico" id="close" title="닫기"><i data-i="x"></i></button></div><div id="dialogContent"></div></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
